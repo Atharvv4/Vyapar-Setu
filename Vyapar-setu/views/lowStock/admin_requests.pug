@@ -1,0 +1,59 @@
+extends ../layout
+
+block content
+  .panel
+    h1 Low-stock requests (Admin)
+    if error
+      p(style="color:red") #{error}
+
+    if !requests || requests.length === 0
+      p No requests found.
+    else
+      table.table
+        thead
+          tr
+            th # 
+            th Store manager
+            th Franchise
+            th Items
+            th Qty
+            th Status
+            th Created
+            th Actions
+        tbody
+          each req, idx in requests
+            tr
+              td #{idx + 1}
+              td
+                if req.store_manager
+                  | #{req.store_manager.firstName || ''} #{req.store_manager.lastName || ''} 
+                  br
+                  small #{req.store_manager.email || ''}
+                else
+                  | —
+              td #{req.franchise_name || req.franchise_id || '—'}
+              td
+                ul
+                  each it in req.items
+                    li #{it.name} (SKU: #{it.product || '—'}) × #{it.quantity}
+              td #{(req.items || []).reduce((s,i)=>s + (Number(i.quantity)||0),0)}
+              td #{req.status}
+              td #{new Date(req.createdAt).toLocaleString()}
+              td
+                if req.status === 'pending'
+                  // approve form (simple POST)
+                  form(action=`/order/low-stock/admin/requests/${req._id}/approve`, method="post", style="display:inline")
+                    button.btn(type="submit" onclick="return confirm('Approve this request and increment stock?')") Approve
+                  // reject form (simple POST)
+                  form(action=`/order/low-stock/admin/requests/${req._id}/reject`, method="post", style="display:inline; margin-left:6px")
+                    input(type="hidden", name="reason", value="")
+                    button.btn(type="submit" onclick="return confirm('Reject this request?')") Reject
+                else
+                  | Processed: #{req.status}
+                  if req.approvedBy
+                    br
+                    small Approved/Handled by #{req.approvedBy || '—'}
+
+  // optional small link back
+  p
+    a.btn(href="/dashboard") Back to dashboard

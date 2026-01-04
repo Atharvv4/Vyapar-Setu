@@ -1,0 +1,16 @@
+extends ../layout
+
+block content
+  .product-page
+    h1 Add Product
+    form(method="POST", action="/api/v1/product/add")
+      label Name
+      input(type="text", name="name", required)
+      label Category
+      input(type="text", name="category")
+      label Unit Price
+      input(type="number", name="unit_price", step="0.01", required)
+      label Stock Left
+      input(type="number", name="stock_left", required)
+      button.btn(type="submit") Add Product
+      a.btn(href="/api/v1/product") Cancel

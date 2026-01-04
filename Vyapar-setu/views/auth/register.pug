@@ -1,0 +1,71 @@
+extends ../layout
+
+block content
+  h1 Register
+  if error
+    p(style="color:red") #{error}
+  form(method="post", action="/auth/register" id="registerForm")
+    div
+      label(for="firstName") First name
+      input(type="text", name="firstName" required)
+    div
+      label(for="lastName") Last name
+      input(type="text", name="lastName" required)
+    div
+      label(for="email") Email
+      input(type="email", name="email" required)
+    div
+      label(for="contactNumber") Contact Number
+      input(type="text", name="contactNumber")
+    div
+      label(for="password") Password
+      input(type="password", name="password" required)
+    div
+      label(for="confirmPassword") Confirm Password
+      input(type="password", name="confirmPassword" required)
+    div
+      label(for="role") Role
+      select(name="role" id="roleSelect")
+        option(value="buyer") Buyer
+        option(value="store-manager") Store Manager
+        option(value="admin") Admin
+
+    // franchise-select container (hidden by default)
+    .franchise-block(style="display:none;" id="franchiseBlock")
+      label(for="franchise_id") Franchise (assign manager to)
+      if franchises && franchises.length
+        select(name="franchise_id" id="franchiseSelect" required)
+          option(value="") -- Select franchise --
+          each f in franchises
+            option(value=f._id) #{f.franchise_name} (#{f.city || '—'})
+      else
+        // fallback text input when no franchises loaded
+        input(type="text", name="franchise_name" placeholder="Franchise name (if not listed)")
+
+    div
+      button(type="submit") Register
+  p
+    a(href="/auth/login") Already have an account? Login
+
+  // small client JS inline (alternatively serve as public/js/register.js)
+  script.
+    (function(){
+      const roleSelect = document.getElementById('roleSelect');
+      const franchiseBlock = document.getElementById('franchiseBlock');
+      const franchiseSelect = document.getElementById('franchiseSelect');
+
+      function updateFranchiseVisibility() {
+        const role = roleSelect.value;
+        if (role === 'store-manager') {
+          franchiseBlock.style.display = 'block';
+          if (franchiseSelect) franchiseSelect.setAttribute('required', 'required');
+        } else {
+          franchiseBlock.style.display = 'none';
+          if (franchiseSelect) franchiseSelect.removeAttribute('required');
+        }
+      }
+
+      roleSelect.addEventListener('change', updateFranchiseVisibility);
+      // run on load (in case browser preselects)
+      updateFranchiseVisibility();
+    })();

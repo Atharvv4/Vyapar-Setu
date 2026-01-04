@@ -1,0 +1,80 @@
+extends ../layout
+
+block content
+  .panel
+    h1 Low-stock order — Store manager
+    if error
+      p(style="color:red") #{error}
+    if infoMessage
+      p(style="color:orange") #{infoMessage}
+
+    if !products || products.length === 0
+      p No low-stock products found for your store.
+      p
+        a.btn(href="/dashboard") Back to dashboard
+    else
+      form(action="/order/low-stock/request", method="post")
+        table.table
+          thead
+            tr
+              th Select
+              th SKU
+              th Name
+              th Stock left
+              th Order qty
+          tbody
+            each p in products
+              tr
+                td
+                  input(type="checkbox", name="itemsCheckbox", value=p._id, data-id=p._id, class="item-checkbox")
+                td #{p.sku || '—'}
+                td #{p.name || '—'}
+                td #{p.stock_left != null ? p.stock_left : '—'}
+                td
+                  input.qty-input(type="number", name=`itemsQty[${p._id}]`, min="1", value="1", style="width:70px")
+        p
+          button.btn(type="submit") Submit order request
+
+  script.
+    // Small client-side helper to ensure only selected items submitted in a simple format server expects.
+    (function(){
+      const form = document.currentScript.parentNode.querySelector('form');
+      if(!form) return;
+      form.addEventListener('submit', function(e){
+        // Build array payload as hidden inputs named items[]
+        // We'll create hidden inputs: items[][productId], items[][quantity]
+        // First remove any existing helper inputs
+        document.querySelectorAll('input[data-helper="lowstock"]').forEach(n=>n.remove());
+        const rows = Array.from(form.querySelectorAll('tr'));
+        const inputs = [];
+        rows.forEach(tr=>{
+          const checkbox = tr.querySelector('.item-checkbox');
+          if(!checkbox) return;
+          if(!checkbox.checked) return;
+          const pid = checkbox.value;
+          const qtyInput = form.querySelector(`input[name="itemsQty[${pid}]"]`);
+          const qty = qtyInput ? Number(qtyInput.value || 1) : 1;
+          // create hidden inputs with names items[][productId] and items[][quantity]
+          const inpId = document.createElement('input');
+          inpId.type = 'hidden';
+          inpId.name = 'items[][productId]';
+          inpId.value = pid;
+          inpId.setAttribute('data-helper','lowstock');
+          const inpQty = document.createElement('input');
+          inpQty.type = 'hidden';
+          inpQty.name = 'items[][quantity]';
+          inpQty.value = String(qty);
+          inpQty.setAttribute('data-helper','lowstock');
+          form.appendChild(inpId);
+          form.appendChild(inpQty);
+        });
+        // if nothing selected, prevent submit and alert
+        if(!document.querySelector('input[data-helper="lowstock"]')) {
+          e.preventDefault();
+          alert('Please select at least one product to order.');
+          return false;
+        }
+        // allow submit — server route will parse items[] pairs
+        return true;
+      });
+    })();

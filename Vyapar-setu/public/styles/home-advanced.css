@@ -1,0 +1,298 @@
+/* home-advanced.css
+   Advanced styles for Inventory Management System
+   Save under public/styles/home-advanced.css
+*/
+
+/* ------------------------------
+   Design tokens
+   ------------------------------ */
+:root{
+  --bg: #0f172a10;
+  --surface: #ffffff;
+  --muted: #6b7280;
+  --text: #0f172a;
+  --primary: #2563eb;
+  --primary-600: #1e40af;
+  --accent: #06b6d4;
+  --success: #10b981;
+  --danger: #ef4444;
+  --glass: rgba(255,255,255,0.7);
+  --shadow-lg: 0 14px 44px rgba(15,23,42,0.12);
+  --shadow-sm: 0 6px 20px rgba(15,23,42,0.06);
+  --radius: 12px;
+  --gap: 18px;
+  --container: 1200px;
+  --focus-ring: 0 6px 20px rgba(37,99,235,0.12);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Dark mode tokens */
+:root[data-theme="dark"]{
+  --bg: #0b1220;
+  --surface: #07090d;
+  --muted: #9ca3af;
+  --text: #e6eef8;
+  --primary: #4f8cff;
+  --primary-600: #2b6cf6;
+  --accent: #06b6d4;
+  --shadow-lg: 0 18px 48px rgba(2,6,23,0.6);
+  --shadow-sm: 0 8px 24px rgba(2,6,23,0.4);
+}
+
+/* ------------------------------
+   Global
+   ------------------------------ */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:linear-gradient(180deg, rgba(247,250,253,1), var(--bg));
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.4;
+  font-size:15px;
+  padding: 0;
+}
+
+/* container */
+.container{
+  max-width:var(--container);
+  margin:28px auto;
+  padding:0 20px;
+}
+
+/* header */
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:var(--gap);
+  margin-bottom:22px;
+}
+.brand{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.logo{
+  height:48px;width:48px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:white;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:var(--shadow-sm)
+}
+.nav {
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+/* subtle glass panel */
+.panel {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding:16px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ------------------------------
+   Hero
+   ------------------------------ */
+.hero {
+  display:grid;
+  grid-template-columns: 1fr 420px;
+  gap:24px;
+  align-items:center;
+  margin-bottom:22px;
+}
+.hero-card{
+  padding:28px;
+  border-radius:14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), var(--surface));
+  box-shadow: var(--shadow-lg);
+}
+.hero h1{font-size:28px;margin:0 0 8px}
+.hero p{margin:0 0 14px;color:var(--muted)}
+
+/* CTA buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 16px;
+  border-radius:10px;
+  background:var(--primary);
+  color:white;
+  font-weight:600;
+  text-decoration:none;
+  border:0; cursor:pointer;
+  transition: transform .12s ease, box-shadow .12s ease;
+  box-shadow:none;
+}
+.btn:hover{transform:translateY(-3px); box-shadow:var(--focus-ring)}
+.btn.secondary{background:transparent;color:var(--primary);border:1px solid rgba(37,99,235,0.12)}
+.btn.ghost{background:transparent;color:var(--muted);border:1px dashed rgba(15,23,42,0.06)}
+
+/* ------------------------------
+   KPI grid
+   ------------------------------ */
+.kpis{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:16px;
+  margin-bottom:18px;
+}
+.kpi{
+  background:var(--surface);
+  padding:14px;
+  border-radius:12px;
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.kpi .meta{display:flex;flex-direction:column}
+.kpi .label{font-size:13px;color:var(--muted)}
+.kpi .value{font-size:20px;font-weight:700}
+
+/* ------------------------------
+   Product grid / cards
+   ------------------------------ */
+.grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap:16px;
+}
+.card {
+  background:var(--surface);
+  border-radius:12px;
+  padding:12px;
+  box-shadow:var(--shadow-sm);
+  transition: transform .14s cubic-bezier(.2,.9,.3,1), box-shadow .14s ease;
+}
+.card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg) }
+.card .thumb{height:140px;border-radius:8px;background:linear-gradient(180deg,#fafafa,#fff);display:flex;align-items:center;justify-content:center}
+.card .title{font-weight:700;margin-top:8px}
+.card .meta{color:var(--muted);font-size:13px;margin-top:6px}
+
+/* ------------------------------
+   Forms & auth
+   ------------------------------ */
+.form-auth {
+  max-width:520px;
+  margin: 0 auto;
+  padding:18px;
+  border-radius:12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), var(--surface));
+  box-shadow:var(--shadow-sm);
+}
+.form-row{display:flex;gap:12px}
+.form-row > *{flex:1}
+label{display:block;margin-bottom:6px;font-size:13px;color:var(--muted)}
+.input, input[type="text"], input[type="email"], input[type="password"], textarea, select {
+  width:100%;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid rgba(15,23,42,0.06);
+  background:transparent;
+  outline:none;
+  font-size:14px;
+}
+.input:focus, input:focus { box-shadow: var(--focus-ring); border-color: var(--primary) }
+
+/* small helper text */
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* ------------------------------
+   Table
+   ------------------------------ */
+.table {
+  width:100%;
+  border-collapse:collapse;
+  overflow:hidden;
+  border-radius:10px;
+  box-shadow:var(--shadow-sm);
+}
+.table thead tr{background:linear-gradient(180deg,#fbfdff,#f1f5f9)}
+.table th, .table td {
+  padding:12px 14px;
+  text-align:left;
+  border-bottom:1px solid rgba(15,23,42,0.04);
+}
+.table tbody tr:hover{background: linear-gradient(90deg, rgba(37,99,235,0.02), transparent)}
+
+/* table actions */
+.tag{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef2ff;color:var(--primary);font-weight:600;font-size:12px}
+
+/* ------------------------------
+   POS layout helpers
+   ------------------------------ */
+.pos {
+  display:grid;
+  grid-template-columns: 1fr 360px;
+  gap:20px;
+}
+.pos .left{min-height:480px}
+.cart {
+  background:var(--surface);
+  padding:12px;border-radius:12px;box-shadow:var(--shadow-sm);
+}
+.cart .item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(15,23,42,0.04)}
+.total {display:flex;justify-content:space-between;font-weight:700;padding:12px 0}
+
+/* ------------------------------
+   Utilities
+   ------------------------------ */
+.row{display:flex;gap:12px;align-items:center}
+.col{flex:1}
+.center{text-align:center}
+.right{text-align:right}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.p-0{padding:0}
+.mt-1{margin-top:8px}
+.mb-1{margin-bottom:8px}
+
+/* ------------------------------
+   Animations & micro interactions
+   ------------------------------ */
+.fade-up { animation: fadeUp .42s ease both; }
+@keyframes fadeUp { from { opacity:0; transform:translateY(8px)} to { opacity:1; transform:none } }
+
+/* ------------------------------
+   Dark mode toggle (small button)
+   ------------------------------ */
+.dark-toggle {
+  background:transparent;border:1px solid rgba(15,23,42,0.06);padding:8px;border-radius:8px;cursor:pointer;
+}
+[data-theme="dark"] .dark-toggle{ border-color: rgba(255,255,255,0.06); color:var(--text) }
+
+/* ------------------------------
+   Print / Invoice
+   ------------------------------ */
+@media print {
+  body{background:white;color:black}
+  .header,.nav,.btn,.dark-toggle{display:none !important}
+  .card,.panel{box-shadow:none;border:none}
+  .table th,.table td{font-size:12px}
+}
+
+/* ------------------------------
+   Responsive breakpoints
+   ------------------------------ */
+@media (max-width:1100px){
+  .kpis { grid-template-columns: repeat(2, 1fr) }
+  .hero { grid-template-columns: 1fr }
+  .pos { grid-template-columns: 1fr 300px }
+}
+@media (max-width:720px){
+  .grid { grid-template-columns: repeat(auto-fill, minmax(160px,1fr)) }
+  .kpis { grid-template-columns: 1fr; gap:12px }
+  .header { flex-direction:column; align-items:flex-start; gap:10px }
+  .pos { grid-template-columns: 1fr }
+}
+
+/* ------------------------------
+   Misc helpers (icons, monospace)
+   ------------------------------ */
+.mono{font-family:var(--mono);font-size:13px;background:transparent;padding:6px 8px;border-radius:6px}

@@ -1,0 +1,44 @@
+extends ../layout
+
+block content
+  .product-page
+    h1 Stock Management
+
+    if user && (user.role === 'admin' || user.role === 'store-manager')
+      a.btn.add(href="/api/v1/product/add") + Add New Product
+
+    table.table
+      thead
+        tr
+          th ID
+          th Name
+          th Category
+          th Unit Price
+          th Stock Left
+          th Actions
+
+      tbody
+        if products && products.length
+          each product in products
+            tr
+              td #{product._id}
+              td #{product.name}
+              td #{product.category || '—'}
+              td ₹#{product.unit_price ? Number(product.unit_price).toFixed(2) : '0.00'}
+
+              // Stock Left
+              td
+                if product.stock_left <= 5
+                  span(style="color:red; font-weight:bold") #{product.stock_left} (Low)
+                else
+                  | #{product.stock_left}
+
+              // Actions
+              td
+                if user && (user.role === 'admin' || user.role === 'store-manager')
+                  a.btn.edit(href="/api/v1/product/edit/" + product._id) Edit
+                  a.btn.delete(href="/api/v1/product/delete/" + product._id) Delete
+
+        else
+          tr
+            td(colspan="6") No stock records found.

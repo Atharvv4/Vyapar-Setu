@@ -1,0 +1,66 @@
+extends ../layout
+
+block content
+  .pos
+    .pos-left
+      h2 Point of Sale
+      .search
+        input#product-search(type="text" placeholder="Scan barcode or search product by name or sku")
+        button#search-btn.btn Search
+      ul#search-results.list
+
+      hr
+      h3 Cart
+      table#cart-table
+        thead
+          tr
+            th Product
+            th Price
+            th Qty
+            th Line
+            th
+        tbody
+
+      .cart-summary
+        p Subtotal: ₹ 
+          span#subtotal 0
+        p Tax (@ 
+          span#tax-rate-display 18
+          | %): ₹
+          span#tax 0
+        p Discount: ₹ 
+          span#discount-display(type="number") 0
+        p Total: 
+          strong#total 0
+
+      button#checkout-btn.btn Checkout
+
+    .pos-right
+      h3 Quick products
+      div#quick-products
+
+  // Checkout modal
+  .modal#checkout-modal(style="display:none;")
+    .modal-content
+      h3 Checkout
+      label Customer name
+      input#customer-name(type="text" placeholder="optional")
+      label Payment method
+      select#payment-method
+        option(value="Cash") Cash
+        option(value="Credit Card") Credit Card
+        option(value="UPI") UPI
+        option(value="Net Banking") Net Banking
+      label Tax %
+      // input for tax percentage (modal input)
+      input#tax-rate(type="number" value="18" min="0")
+      label Discount (₹)
+      // input for discount (modal input)
+      input#discount-input(type="number" value="0" min="0")
+      p#checkout-error(style="color:red;display:none")
+      button#confirm-checkout.btn Confirm & Create Invoice
+      button#cancel-checkout.btn Cancel
+
+  .notice#message(style="display:none; margin-top:12px;")
+
+  script(src="/js/pos.js")

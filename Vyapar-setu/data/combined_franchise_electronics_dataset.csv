@@ -1,0 +1,501 @@
+transaction_id,franchise_id,franchise_name,city,product_id,product_name,category,unit_price,quantity,total_amount,stock_left,customer_type,payment_method,date
+1,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,3,45000,31,New,Credit Card,2023-02-22
+2,105,TechWorld Pune,Pune,2,Laptop,Computers,55000,5,275000,54,New,Cash,2023-02-17
+3,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,5,35000,77,New,Credit Card,2023-11-29
+4,105,TechWorld Pune,Pune,7,Bluetooth Speaker,Accessories,3500,2,7000,57,Returning,Cash,2023-03-23
+5,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,3,66000,19,New,UPI,2023-02-22
+6,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,1,3500,45,Returning,UPI,2023-01-23
+7,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,1,40000,48,New,UPI,2023-11-18
+8,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,5,110000,24,New,Cash,2023-12-05
+9,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,29,New,Net Banking,2023-05-23
+10,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,2,44000,47,Returning,Credit Card,2023-12-10
+11,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,5,275000,81,New,Credit Card,2023-03-25
+12,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,3,10500,81,New,UPI,2023-01-29
+13,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,3,45000,51,Returning,Cash,2023-04-19
+14,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,2,44000,83,Returning,Net Banking,2023-11-26
+15,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,3,6000,17,New,UPI,2023-10-27
+16,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,4,10000,46,New,Credit Card,2023-09-18
+17,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,1,55000,14,New,Credit Card,2023-12-15
+18,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,1,2500,49,Returning,Net Banking,2023-09-28
+19,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,1,40000,87,New,UPI,2023-11-25
+20,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,3,165000,55,New,Net Banking,2023-01-02
+21,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,2,80000,64,New,UPI,2023-11-24
+22,105,TechWorld Pune,Pune,10,Router,Networking,2500,2,5000,19,Returning,Credit Card,2023-10-04
+23,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,5,75000,41,Returning,Cash,2023-02-27
+24,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,2,60000,7,New,Cash,2023-02-13
+25,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,5,275000,98,New,Credit Card,2023-12-04
+26,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,2,80000,33,Returning,Credit Card,2023-10-04
+27,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,4,120000,85,Returning,Net Banking,2023-09-22
+28,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,2,110000,28,New,UPI,2023-01-11
+29,105,TechWorld Pune,Pune,9,Camera,Photography,40000,2,80000,75,New,Cash,2023-02-06
+30,101,TechWorld Mumbai,Mumbai,4,Smartwatch,Wearables,7000,1,7000,4,Returning,Cash,2023-09-21
+31,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,4,120000,27,New,Net Banking,2023-05-05
+32,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,2,7000,12,New,Net Banking,2023-07-01
+33,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,4,14000,93,New,Cash,2023-02-01
+34,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,1,22000,31,New,Credit Card,2023-10-02
+35,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,4,8000,23,Returning,Net Banking,2023-05-08
+36,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,5,40000,12,New,Cash,2023-02-17
+37,102,TechWorld Delhi,Delhi,3,Headphones,Accessories,2000,4,8000,62,Returning,Credit Card,2023-07-25
+38,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,4,8000,0,Returning,UPI,2023-08-21
+39,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,5,17500,84,Returning,Credit Card,2023-04-08
+40,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,1,7000,74,New,UPI,2023-01-30
+41,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,4,10000,64,New,Cash,2023-09-18
+42,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,1,2000,76,New,Credit Card,2023-07-26
+43,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,2,5000,74,New,Cash,2023-08-03
+44,105,TechWorld Pune,Pune,10,Router,Networking,2500,5,12500,40,Returning,Credit Card,2023-12-09
+45,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,3,21000,50,New,UPI,2023-08-23
+46,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,1,55000,58,New,Cash,2023-10-03
+47,102,TechWorld Delhi,Delhi,9,Camera,Photography,40000,3,120000,16,Returning,Cash,2023-05-06
+48,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,2,60000,56,Returning,Cash,2023-12-08
+49,105,TechWorld Pune,Pune,5,Television,Home Electronics,30000,1,30000,17,Returning,Cash,2023-02-24
+50,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,3,6000,36,New,UPI,2023-04-15
+51,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,4,160000,32,New,Cash,2023-11-21
+52,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,1,30000,0,Returning,Credit Card,2023-11-23
+53,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,4,8000,70,Returning,Cash,2023-02-27
+54,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,5,10000,4,Returning,Credit Card,2023-08-09
+55,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,3,45000,46,New,UPI,2023-04-18
+56,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,3,165000,99,Returning,Credit Card,2023-05-02
+57,102,TechWorld Delhi,Delhi,3,Headphones,Accessories,2000,4,8000,3,New,UPI,2023-07-30
+58,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,2,60000,100,New,Net Banking,2023-01-20
+59,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,2,14000,58,Returning,UPI,2023-04-27
+60,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,2,30000,51,Returning,UPI,2023-02-05
+61,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,5,110000,51,Returning,Cash,2023-03-01
+62,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,5,10000,33,New,Cash,2023-11-02
+63,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,3,66000,55,New,Net Banking,2023-10-23
+64,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,90,Returning,Cash,2023-09-24
+65,105,TechWorld Pune,Pune,4,Smartwatch,Wearables,7000,3,21000,55,New,UPI,2023-11-16
+66,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,3,165000,64,Returning,Net Banking,2023-06-17
+67,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,5,150000,16,New,Net Banking,2023-12-07
+68,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,5,10000,72,Returning,Net Banking,2023-10-08
+69,101,TechWorld Mumbai,Mumbai,5,Television,Home Electronics,30000,3,90000,26,Returning,UPI,2023-08-27
+70,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,2,16000,65,Returning,Credit Card,2023-12-04
+71,101,TechWorld Mumbai,Mumbai,5,Television,Home Electronics,30000,5,150000,84,Returning,Cash,2023-05-01
+72,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,2,14000,18,New,Cash,2023-05-06
+73,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,1,2500,58,Returning,Credit Card,2023-12-23
+74,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,4,32000,31,New,Cash,2023-02-24
+75,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,2,14000,89,Returning,Cash,2023-10-13
+76,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,4,220000,17,Returning,UPI,2023-08-15
+77,105,TechWorld Pune,Pune,9,Camera,Photography,40000,4,160000,70,Returning,Credit Card,2023-09-01
+78,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,2,60000,81,Returning,Net Banking,2023-11-17
+79,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,4,120000,9,Returning,Credit Card,2023-05-20
+80,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,5,110000,10,New,Credit Card,2023-04-29
+81,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,2,4000,8,Returning,Net Banking,2023-06-19
+82,105,TechWorld Pune,Pune,8,Printer,Computers,8000,4,32000,7,New,Net Banking,2023-07-19
+83,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,5,75000,48,Returning,Cash,2023-06-30
+84,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,4,14000,68,New,Net Banking,2023-04-23
+85,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,4,14000,3,Returning,UPI,2023-12-09
+86,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,4,8000,16,New,Net Banking,2023-10-31
+87,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,1,15000,82,Returning,Credit Card,2023-08-25
+88,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,3,45000,48,Returning,Credit Card,2023-08-21
+89,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,4,88000,35,Returning,UPI,2023-02-11
+90,104,TechWorld Hyderabad,Hyderabad,1,Smartphone,Mobile,15000,5,75000,6,Returning,Credit Card,2023-11-29
+91,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,1,15000,31,New,Cash,2023-11-15
+92,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,2,14000,60,New,Credit Card,2023-08-27
+93,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,2,44000,77,New,Credit Card,2023-06-09
+94,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,1,2500,39,Returning,Net Banking,2023-04-12
+95,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,2,5000,13,Returning,Cash,2023-10-17
+96,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,5,110000,54,Returning,Cash,2023-09-17
+97,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,4,60000,62,New,Net Banking,2023-07-05
+98,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,4,8000,22,Returning,Net Banking,2023-08-27
+99,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,3,7500,41,New,Cash,2023-05-23
+100,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,4,28000,72,Returning,UPI,2023-01-15
+101,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,2,44000,62,New,UPI,2023-05-13
+102,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,5,150000,89,Returning,Cash,2023-09-22
+103,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,2,110000,92,Returning,Net Banking,2023-10-12
+104,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,4,32000,57,New,Cash,2023-05-31
+105,102,TechWorld Delhi,Delhi,7,Bluetooth Speaker,Accessories,3500,2,7000,39,Returning,Net Banking,2023-10-11
+106,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,4,88000,95,Returning,UPI,2023-12-26
+107,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,3,90000,32,New,Cash,2023-04-09
+108,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,5,275000,97,New,Credit Card,2023-04-21
+109,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,5,150000,97,Returning,Cash,2023-04-10
+110,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,3,21000,22,Returning,Cash,2023-12-29
+111,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,3,6000,5,New,UPI,2023-12-24
+112,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,1,8000,1,Returning,Net Banking,2023-09-03
+113,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,2,44000,6,Returning,Net Banking,2023-02-28
+114,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,4,14000,9,New,Credit Card,2023-03-18
+115,105,TechWorld Pune,Pune,5,Television,Home Electronics,30000,1,30000,31,New,Net Banking,2023-11-07
+116,105,TechWorld Pune,Pune,10,Router,Networking,2500,2,5000,99,Returning,Net Banking,2023-08-15
+117,103,TechWorld Bangalore,Bangalore,10,Router,Networking,2500,4,10000,39,New,Cash,2023-04-17
+118,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,20,New,Credit Card,2023-10-10
+119,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,1,2000,52,Returning,Net Banking,2023-05-30
+120,101,TechWorld Mumbai,Mumbai,4,Smartwatch,Wearables,7000,3,21000,90,Returning,Net Banking,2023-02-06
+121,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,5,150000,84,New,Net Banking,2023-02-28
+122,105,TechWorld Pune,Pune,4,Smartwatch,Wearables,7000,2,14000,34,New,Cash,2023-01-31
+123,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,5,150000,95,Returning,Net Banking,2023-03-05
+124,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,4,120000,34,Returning,Net Banking,2023-02-11
+125,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,4,60000,94,Returning,UPI,2023-01-14
+126,101,TechWorld Mumbai,Mumbai,4,Smartwatch,Wearables,7000,5,35000,75,New,UPI,2023-10-23
+127,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,4,8000,66,Returning,UPI,2023-04-03
+128,105,TechWorld Pune,Pune,7,Bluetooth Speaker,Accessories,3500,4,14000,11,Returning,UPI,2023-07-29
+129,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,1,22000,20,Returning,Net Banking,2023-12-22
+130,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,4,120000,97,New,Net Banking,2023-02-15
+131,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,3,90000,14,Returning,Cash,2023-12-03
+132,105,TechWorld Pune,Pune,8,Printer,Computers,8000,4,32000,6,New,UPI,2023-11-15
+133,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,1,8000,26,Returning,Credit Card,2023-05-28
+134,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,1,8000,3,New,Credit Card,2023-06-09
+135,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,5,75000,52,New,Credit Card,2023-02-28
+136,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,2,110000,63,Returning,UPI,2023-08-01
+137,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,2,16000,58,New,Net Banking,2023-04-08
+138,105,TechWorld Pune,Pune,9,Camera,Photography,40000,2,80000,8,Returning,Net Banking,2023-06-24
+139,105,TechWorld Pune,Pune,5,Television,Home Electronics,30000,1,30000,36,Returning,Net Banking,2023-03-18
+140,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,4,160000,44,Returning,Net Banking,2023-08-22
+141,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,2,14000,73,Returning,Credit Card,2023-07-30
+142,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,4,88000,90,Returning,Net Banking,2023-12-06
+143,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,1,8000,16,Returning,Cash,2023-08-14
+144,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,4,160000,1,New,Net Banking,2023-12-02
+145,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,4,220000,100,Returning,UPI,2023-11-16
+146,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,3,165000,86,Returning,UPI,2023-11-17
+147,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,1,40000,79,New,Credit Card,2023-11-20
+148,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,1,7000,55,New,Cash,2023-08-16
+149,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,5,Returning,Cash,2023-05-31
+150,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,4,88000,18,New,Net Banking,2023-10-17
+151,102,TechWorld Delhi,Delhi,3,Headphones,Accessories,2000,2,4000,10,Returning,Credit Card,2023-09-12
+152,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,2,4000,59,Returning,Net Banking,2023-05-11
+153,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,3,24000,86,New,Cash,2023-08-15
+154,103,TechWorld Bangalore,Bangalore,10,Router,Networking,2500,3,7500,81,Returning,UPI,2023-08-22
+155,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,4,28000,61,New,Credit Card,2023-07-15
+156,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,5,110000,37,Returning,Cash,2023-12-04
+157,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,1,30000,72,New,Net Banking,2023-05-27
+158,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,3,7500,28,New,UPI,2023-12-14
+159,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,1,55000,39,Returning,Cash,2023-10-24
+160,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,1,2000,37,Returning,Net Banking,2023-03-31
+161,102,TechWorld Delhi,Delhi,3,Headphones,Accessories,2000,5,10000,46,Returning,Credit Card,2023-05-12
+162,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,3,90000,14,Returning,Cash,2023-03-14
+163,102,TechWorld Delhi,Delhi,7,Bluetooth Speaker,Accessories,3500,5,17500,46,New,Net Banking,2023-01-08
+164,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,1,40000,58,Returning,UPI,2023-10-27
+165,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,1,22000,86,New,Net Banking,2023-01-13
+166,105,TechWorld Pune,Pune,9,Camera,Photography,40000,3,120000,78,New,Cash,2023-11-22
+167,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,4,120000,14,New,Cash,2023-01-20
+168,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,1,8000,12,New,Credit Card,2023-07-18
+169,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,5,110000,53,New,Net Banking,2023-12-02
+170,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,5,40000,52,Returning,Cash,2023-12-20
+171,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,4,28000,56,New,UPI,2023-02-20
+172,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,3,120000,7,Returning,UPI,2023-04-08
+173,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,1,8000,84,New,Cash,2023-01-26
+174,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,2,14000,100,New,Cash,2023-10-11
+175,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,2,5000,29,Returning,Credit Card,2023-11-02
+176,101,TechWorld Mumbai,Mumbai,5,Television,Home Electronics,30000,2,60000,16,Returning,Credit Card,2023-02-26
+177,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,1,2000,45,New,UPI,2023-01-09
+178,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,16,Returning,Cash,2023-02-02
+179,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,3,24000,65,New,Net Banking,2023-09-15
+180,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,1,2500,93,Returning,Net Banking,2023-11-26
+181,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,4,60000,51,Returning,Cash,2023-09-09
+182,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,1,55000,41,New,Cash,2023-03-06
+183,103,TechWorld Bangalore,Bangalore,10,Router,Networking,2500,5,12500,70,Returning,Net Banking,2023-11-02
+184,105,TechWorld Pune,Pune,5,Television,Home Electronics,30000,4,120000,64,Returning,Cash,2023-12-26
+185,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,2,80000,55,Returning,Credit Card,2023-07-31
+186,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,4,32000,53,New,UPI,2023-08-07
+187,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,3,90000,19,Returning,Cash,2023-02-16
+188,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,4,220000,12,Returning,Credit Card,2023-10-12
+189,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,5,12500,71,Returning,Cash,2023-07-30
+190,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,1,3500,36,Returning,UPI,2023-02-23
+191,105,TechWorld Pune,Pune,9,Camera,Photography,40000,2,80000,19,Returning,Credit Card,2023-02-25
+192,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,3,120000,14,Returning,Credit Card,2023-08-08
+193,105,TechWorld Pune,Pune,10,Router,Networking,2500,5,12500,86,New,UPI,2023-01-15
+194,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,3,90000,43,Returning,Cash,2023-04-03
+195,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,4,10000,8,New,Cash,2023-02-16
+196,105,TechWorld Pune,Pune,4,Smartwatch,Wearables,7000,4,28000,53,Returning,UPI,2023-03-22
+197,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,3,90000,99,New,Cash,2023-03-21
+198,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,1,2500,86,New,UPI,2023-08-15
+199,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,5,40000,56,Returning,UPI,2023-04-21
+200,105,TechWorld Pune,Pune,2,Laptop,Computers,55000,3,165000,55,New,UPI,2023-12-14
+201,105,TechWorld Pune,Pune,8,Printer,Computers,8000,5,40000,85,Returning,Cash,2023-04-23
+202,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,1,2500,0,New,UPI,2023-04-19
+203,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,3,90000,41,New,Cash,2023-09-12
+204,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,2,4000,48,New,UPI,2023-02-06
+205,104,TechWorld Hyderabad,Hyderabad,1,Smartphone,Mobile,15000,4,60000,2,Returning,Cash,2023-06-10
+206,105,TechWorld Pune,Pune,7,Bluetooth Speaker,Accessories,3500,5,17500,51,Returning,UPI,2023-02-28
+207,104,TechWorld Hyderabad,Hyderabad,1,Smartphone,Mobile,15000,3,45000,21,Returning,UPI,2023-02-15
+208,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,2,110000,55,Returning,Cash,2023-07-22
+209,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,2,44000,42,New,Cash,2023-09-19
+210,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,5,200000,24,Returning,UPI,2023-11-27
+211,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,1,7000,18,Returning,Credit Card,2023-03-30
+212,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,1,2000,22,Returning,Net Banking,2023-10-16
+213,105,TechWorld Pune,Pune,8,Printer,Computers,8000,5,40000,82,Returning,UPI,2023-03-19
+214,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,4,220000,56,Returning,UPI,2023-10-30
+215,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,5,110000,9,Returning,Net Banking,2023-08-20
+216,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,3,45000,36,New,Cash,2023-11-11
+217,105,TechWorld Pune,Pune,9,Camera,Photography,40000,4,160000,59,New,Net Banking,2023-10-20
+218,102,TechWorld Delhi,Delhi,6,Tablet,Mobile,22000,5,110000,60,New,Cash,2023-08-19
+219,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,1,22000,64,New,Cash,2023-05-07
+220,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,5,40000,66,New,UPI,2023-07-10
+221,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,4,14000,99,Returning,Cash,2023-11-20
+222,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,3,165000,12,Returning,UPI,2023-05-10
+223,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,3,6000,10,New,UPI,2023-06-08
+224,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,5,10000,90,New,UPI,2023-10-14
+225,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,2,44000,85,New,Net Banking,2023-09-18
+226,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,3,45000,39,New,Credit Card,2023-06-24
+227,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,2,14000,17,New,Cash,2023-06-01
+228,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,5,200000,94,New,UPI,2023-11-13
+229,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,4,10000,19,New,Credit Card,2023-12-21
+230,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,4,8000,5,Returning,UPI,2023-12-13
+231,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,5,40000,36,Returning,Credit Card,2023-10-01
+232,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,4,120000,24,Returning,Net Banking,2023-08-25
+233,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,5,17500,67,Returning,Credit Card,2023-04-13
+234,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,3,6000,6,Returning,UPI,2023-10-11
+235,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,1,40000,36,New,Credit Card,2023-05-20
+236,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,2,80000,55,New,Credit Card,2023-08-19
+237,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,4,60000,6,Returning,UPI,2023-05-01
+238,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,3,165000,28,New,UPI,2023-02-20
+239,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,2,4000,4,Returning,Net Banking,2023-12-23
+240,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,4,32000,78,New,Cash,2023-01-10
+241,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,2,14000,70,Returning,Cash,2023-05-28
+242,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,6,New,Net Banking,2023-11-24
+243,105,TechWorld Pune,Pune,8,Printer,Computers,8000,1,8000,14,Returning,Cash,2023-11-20
+244,105,TechWorld Pune,Pune,10,Router,Networking,2500,2,5000,91,New,UPI,2023-08-08
+245,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,3,7500,30,Returning,Credit Card,2023-12-07
+246,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,3,120000,8,New,Net Banking,2023-08-29
+247,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,3,10500,32,New,UPI,2023-02-04
+248,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,1,7000,98,Returning,Credit Card,2023-01-23
+249,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,3,120000,82,New,Net Banking,2023-12-23
+250,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,2,4000,8,Returning,Cash,2023-05-31
+251,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,2,30000,5,Returning,UPI,2023-09-21
+252,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,4,160000,32,New,Credit Card,2023-05-27
+253,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,3,45000,34,New,UPI,2023-08-12
+254,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,4,32000,43,New,Net Banking,2023-12-21
+255,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,5,110000,34,New,Net Banking,2023-02-10
+256,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,2,5000,69,Returning,UPI,2023-02-22
+257,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,3,66000,39,Returning,Net Banking,2023-03-27
+258,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,4,88000,5,Returning,Net Banking,2023-05-21
+259,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,4,220000,46,New,Cash,2023-03-15
+260,105,TechWorld Pune,Pune,8,Printer,Computers,8000,1,8000,16,New,Credit Card,2023-11-27
+261,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,4,88000,72,New,Credit Card,2023-12-14
+262,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,3,66000,56,New,Credit Card,2023-09-29
+263,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,3,10500,83,Returning,Credit Card,2023-02-28
+264,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,4,8000,66,Returning,Cash,2023-05-15
+265,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,2,16000,78,Returning,Net Banking,2023-04-13
+266,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,1,2000,57,New,Net Banking,2023-02-14
+267,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,1,22000,70,Returning,UPI,2023-03-22
+268,102,TechWorld Delhi,Delhi,6,Tablet,Mobile,22000,5,110000,28,New,Credit Card,2023-03-13
+269,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,1,8000,46,Returning,Net Banking,2023-10-10
+270,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,1,2500,8,Returning,Net Banking,2023-09-03
+271,105,TechWorld Pune,Pune,7,Bluetooth Speaker,Accessories,3500,4,14000,73,New,Credit Card,2023-06-12
+272,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,4,32000,87,Returning,Credit Card,2023-10-10
+273,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,2,4000,55,New,Cash,2023-09-23
+274,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,2,60000,20,Returning,Credit Card,2023-06-27
+275,105,TechWorld Pune,Pune,5,Television,Home Electronics,30000,1,30000,32,New,UPI,2023-03-06
+276,103,TechWorld Bangalore,Bangalore,10,Router,Networking,2500,5,12500,11,New,Credit Card,2023-03-29
+277,105,TechWorld Pune,Pune,10,Router,Networking,2500,3,7500,72,New,Cash,2023-02-11
+278,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,3,7500,83,New,Net Banking,2023-11-13
+279,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,5,40000,37,Returning,Net Banking,2023-05-06
+280,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,4,120000,9,New,Credit Card,2023-08-14
+281,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,4,32000,26,Returning,Credit Card,2023-06-10
+282,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,4,88000,16,Returning,Cash,2023-06-13
+283,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,1,8000,34,Returning,Credit Card,2023-03-14
+284,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,3,45000,49,Returning,Credit Card,2023-03-23
+285,103,TechWorld Bangalore,Bangalore,10,Router,Networking,2500,3,7500,24,New,Net Banking,2023-09-21
+286,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,3,24000,63,New,Cash,2023-07-21
+287,105,TechWorld Pune,Pune,8,Printer,Computers,8000,2,16000,27,Returning,Cash,2023-01-26
+288,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,5,40000,83,Returning,UPI,2023-10-02
+289,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,4,220000,17,Returning,UPI,2023-07-26
+290,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,4,60000,6,New,UPI,2023-10-11
+291,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,4,220000,64,Returning,UPI,2023-11-16
+292,105,TechWorld Pune,Pune,2,Laptop,Computers,55000,2,110000,12,Returning,UPI,2023-06-23
+293,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,2,44000,25,Returning,Cash,2023-01-24
+294,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,3,6000,60,Returning,Credit Card,2023-11-07
+295,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,3,6000,78,Returning,Credit Card,2023-07-21
+296,105,TechWorld Pune,Pune,5,Television,Home Electronics,30000,5,150000,43,Returning,UPI,2023-09-01
+297,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,3,66000,86,New,Net Banking,2023-10-26
+298,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,5,75000,60,Returning,Credit Card,2023-01-27
+299,105,TechWorld Pune,Pune,8,Printer,Computers,8000,2,16000,67,Returning,Credit Card,2023-12-15
+300,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,5,75000,89,New,Credit Card,2023-01-10
+301,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,4,88000,19,Returning,Credit Card,2023-07-30
+302,105,TechWorld Pune,Pune,10,Router,Networking,2500,4,10000,94,New,Credit Card,2023-09-23
+303,102,TechWorld Delhi,Delhi,9,Camera,Photography,40000,3,120000,84,Returning,Net Banking,2023-06-10
+304,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,5,40000,43,Returning,UPI,2023-11-09
+305,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,2,14000,35,Returning,Credit Card,2023-06-02
+306,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,4,28000,40,Returning,UPI,2023-10-14
+307,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,1,30000,73,Returning,Net Banking,2023-06-26
+308,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,36,New,UPI,2023-08-15
+309,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,2,16000,25,Returning,UPI,2023-03-12
+310,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,5,12500,30,New,Cash,2023-12-09
+311,105,TechWorld Pune,Pune,4,Smartwatch,Wearables,7000,2,14000,6,New,Net Banking,2023-06-19
+312,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,2,110000,0,New,Net Banking,2023-12-01
+313,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,2,16000,96,Returning,UPI,2023-05-27
+314,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,5,275000,29,New,Credit Card,2023-08-02
+315,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,4,60000,100,Returning,Credit Card,2023-05-29
+316,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,3,45000,72,New,UPI,2023-05-26
+317,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,5,200000,63,New,Net Banking,2023-05-20
+318,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,3,165000,20,Returning,UPI,2023-04-06
+319,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,3,66000,72,New,Credit Card,2023-11-09
+320,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,5,17500,41,New,Net Banking,2023-12-09
+321,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,2,4000,61,Returning,Credit Card,2023-01-04
+322,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,2,7000,57,Returning,UPI,2023-06-04
+323,105,TechWorld Pune,Pune,10,Router,Networking,2500,1,2500,33,Returning,Credit Card,2023-02-01
+324,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,3,24000,20,Returning,UPI,2023-12-20
+325,101,TechWorld Mumbai,Mumbai,5,Television,Home Electronics,30000,3,90000,78,New,Credit Card,2023-03-10
+326,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,4,8000,95,Returning,Net Banking,2023-12-26
+327,105,TechWorld Pune,Pune,8,Printer,Computers,8000,5,40000,85,New,Credit Card,2023-12-15
+328,105,TechWorld Pune,Pune,2,Laptop,Computers,55000,5,275000,57,Returning,Cash,2023-10-16
+329,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,5,75000,64,New,Credit Card,2023-03-26
+330,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,4,160000,14,New,Net Banking,2023-02-16
+331,105,TechWorld Pune,Pune,8,Printer,Computers,8000,1,8000,58,New,Net Banking,2023-08-22
+332,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,5,75000,59,Returning,Cash,2023-07-22
+333,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,2,30000,74,New,Cash,2023-08-05
+334,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,5,275000,7,New,Net Banking,2023-01-17
+335,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,2,7000,98,New,Net Banking,2023-07-11
+336,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,4,32000,48,New,Credit Card,2023-12-01
+337,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,2,110000,68,Returning,Credit Card,2023-04-25
+338,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,3,45000,59,Returning,Net Banking,2023-04-28
+339,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,3,24000,19,Returning,Credit Card,2023-02-27
+340,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,5,17500,98,New,Credit Card,2023-04-16
+341,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,5,275000,4,Returning,Cash,2023-05-06
+342,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,4,14000,29,New,Cash,2023-03-13
+343,105,TechWorld Pune,Pune,5,Television,Home Electronics,30000,2,60000,93,Returning,UPI,2023-05-02
+344,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,5,10000,28,Returning,UPI,2023-05-21
+345,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,5,200000,94,New,Net Banking,2023-10-12
+346,104,TechWorld Hyderabad,Hyderabad,1,Smartphone,Mobile,15000,3,45000,82,Returning,UPI,2023-12-23
+347,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,2,7000,38,Returning,Credit Card,2023-10-03
+348,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,2,14000,38,New,Net Banking,2023-01-30
+349,105,TechWorld Pune,Pune,7,Bluetooth Speaker,Accessories,3500,4,14000,71,New,Net Banking,2023-05-05
+350,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,3,21000,82,New,Net Banking,2023-07-09
+351,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,2,80000,6,Returning,Net Banking,2023-12-11
+352,105,TechWorld Pune,Pune,10,Router,Networking,2500,1,2500,9,New,Credit Card,2023-09-03
+353,102,TechWorld Delhi,Delhi,6,Tablet,Mobile,22000,3,66000,1,New,Credit Card,2023-03-02
+354,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,5,35000,90,New,Net Banking,2023-05-03
+355,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,3,66000,48,Returning,UPI,2023-06-07
+356,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,5,110000,63,Returning,Cash,2023-08-29
+357,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,3,21000,40,Returning,Cash,2023-10-16
+358,102,TechWorld Delhi,Delhi,3,Headphones,Accessories,2000,1,2000,33,Returning,UPI,2023-03-20
+359,102,TechWorld Delhi,Delhi,6,Tablet,Mobile,22000,2,44000,48,New,Net Banking,2023-10-09
+360,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,4,120000,92,Returning,Net Banking,2023-03-28
+361,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,2,4000,92,Returning,Credit Card,2023-10-05
+362,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,1,40000,9,New,Cash,2023-07-31
+363,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,1,7000,90,New,Cash,2023-04-22
+364,105,TechWorld Pune,Pune,8,Printer,Computers,8000,3,24000,7,Returning,Net Banking,2023-01-09
+365,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,5,200000,52,New,Cash,2023-09-29
+366,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,3,120000,2,Returning,Credit Card,2023-02-24
+367,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,2,80000,30,New,UPI,2023-07-01
+368,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,1,3500,47,Returning,Net Banking,2023-10-17
+369,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,3,21000,87,New,Cash,2023-02-17
+370,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,4,14000,70,Returning,Cash,2023-11-23
+371,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,1,2000,63,Returning,UPI,2023-10-17
+372,101,TechWorld Mumbai,Mumbai,9,Camera,Photography,40000,1,40000,29,New,Net Banking,2023-05-19
+373,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,3,165000,69,New,Credit Card,2023-06-11
+374,101,TechWorld Mumbai,Mumbai,4,Smartwatch,Wearables,7000,5,35000,18,Returning,Cash,2023-06-03
+375,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,2,5000,72,Returning,UPI,2023-07-16
+376,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,5,275000,95,Returning,Cash,2023-02-20
+377,104,TechWorld Hyderabad,Hyderabad,4,Smartwatch,Wearables,7000,1,7000,43,Returning,UPI,2023-01-16
+378,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,4,32000,29,Returning,Net Banking,2023-08-10
+379,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,4,10000,10,Returning,Credit Card,2024-01-01
+380,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,3,165000,19,Returning,Credit Card,2023-07-19
+381,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,1,22000,11,New,UPI,2023-08-16
+382,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,1,30000,16,New,Credit Card,2023-08-09
+383,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,5,200000,65,Returning,Cash,2023-01-14
+384,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,5,110000,11,Returning,Net Banking,2023-01-07
+385,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,4,14000,99,New,Credit Card,2023-10-20
+386,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,4,8000,21,New,UPI,2023-06-04
+387,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,2,16000,8,New,Net Banking,2023-05-22
+388,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,4,120000,100,New,UPI,2023-05-09
+389,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,5,40000,78,New,Net Banking,2023-02-24
+390,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,50,Returning,Net Banking,2023-06-18
+391,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,4,88000,83,New,UPI,2023-06-14
+392,105,TechWorld Pune,Pune,4,Smartwatch,Wearables,7000,4,28000,40,New,Net Banking,2023-06-13
+393,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,5,40000,100,New,UPI,2023-07-12
+394,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,3,10500,14,New,Credit Card,2023-12-16
+395,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,4,60000,90,New,Net Banking,2023-05-30
+396,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,4,14000,17,Returning,Credit Card,2023-05-10
+397,102,TechWorld Delhi,Delhi,7,Bluetooth Speaker,Accessories,3500,4,14000,9,Returning,Net Banking,2023-10-26
+398,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,5,200000,88,Returning,Cash,2023-07-04
+399,105,TechWorld Pune,Pune,10,Router,Networking,2500,1,2500,13,New,UPI,2023-03-27
+400,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,5,75000,82,Returning,UPI,2023-08-09
+401,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,1,15000,33,New,Credit Card,2023-08-17
+402,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,4,14000,98,New,UPI,2023-01-13
+403,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,3,165000,53,New,Cash,2023-03-14
+404,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,3,90000,58,New,Net Banking,2023-06-28
+405,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,4,220000,92,Returning,UPI,2023-02-04
+406,103,TechWorld Bangalore,Bangalore,1,Smartphone,Mobile,15000,1,15000,2,Returning,Cash,2023-12-13
+407,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,5,35000,22,New,UPI,2023-10-14
+408,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,2,16000,51,New,Credit Card,2023-11-24
+409,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,1,3500,94,New,Net Banking,2023-10-31
+410,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,1,3500,90,New,Credit Card,2023-05-23
+411,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,1,2500,68,New,UPI,2023-06-16
+412,102,TechWorld Delhi,Delhi,8,Printer,Computers,8000,1,8000,33,Returning,UPI,2023-11-02
+413,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,4,10000,75,New,UPI,2023-06-30
+414,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,2,5000,86,Returning,Cash,2023-12-11
+415,102,TechWorld Delhi,Delhi,6,Tablet,Mobile,22000,1,22000,30,Returning,Cash,2023-04-04
+416,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,5,10000,49,Returning,Credit Card,2023-10-22
+417,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,2,7000,62,New,Credit Card,2023-09-08
+418,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,2,4000,40,Returning,Cash,2023-07-03
+419,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,2,16000,24,Returning,Net Banking,2023-07-29
+420,104,TechWorld Hyderabad,Hyderabad,7,Bluetooth Speaker,Accessories,3500,4,14000,62,New,Cash,2023-10-17
+421,101,TechWorld Mumbai,Mumbai,4,Smartwatch,Wearables,7000,3,21000,4,Returning,Credit Card,2023-10-03
+422,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,4,8000,72,Returning,Cash,2023-10-21
+423,101,TechWorld Mumbai,Mumbai,5,Television,Home Electronics,30000,5,150000,46,New,Net Banking,2023-10-07
+424,102,TechWorld Delhi,Delhi,7,Bluetooth Speaker,Accessories,3500,1,3500,94,New,UPI,2023-01-17
+425,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,3,90000,11,Returning,Cash,2023-05-02
+426,102,TechWorld Delhi,Delhi,10,Router,Networking,2500,3,7500,90,Returning,Credit Card,2023-11-12
+427,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,2,14000,7,Returning,UPI,2023-11-02
+428,105,TechWorld Pune,Pune,3,Headphones,Accessories,2000,3,6000,90,Returning,UPI,2023-10-21
+429,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,1,40000,17,Returning,Cash,2023-05-22
+430,102,TechWorld Delhi,Delhi,3,Headphones,Accessories,2000,2,4000,18,Returning,Credit Card,2023-12-13
+431,104,TechWorld Hyderabad,Hyderabad,8,Printer,Computers,8000,2,16000,73,Returning,Net Banking,2023-07-12
+432,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,1,55000,51,Returning,UPI,2023-08-21
+433,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,5,110000,0,New,Net Banking,2023-11-22
+434,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,5,275000,50,New,Net Banking,2023-04-19
+435,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,3,90000,36,Returning,Credit Card,2023-10-17
+436,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,1,22000,5,New,Net Banking,2023-01-09
+437,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,4,8000,58,New,Net Banking,2023-04-14
+438,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,2,60000,35,New,UPI,2023-05-09
+439,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,2,44000,6,Returning,UPI,2023-12-25
+440,102,TechWorld Delhi,Delhi,7,Bluetooth Speaker,Accessories,3500,1,3500,90,New,Cash,2023-04-20
+441,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,2,110000,75,New,Net Banking,2023-01-05
+442,101,TechWorld Mumbai,Mumbai,6,Tablet,Mobile,22000,1,22000,54,New,Net Banking,2023-02-06
+443,102,TechWorld Delhi,Delhi,7,Bluetooth Speaker,Accessories,3500,1,3500,93,New,Cash,2023-06-10
+444,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,2,60000,48,New,Credit Card,2023-02-05
+445,105,TechWorld Pune,Pune,10,Router,Networking,2500,1,2500,78,New,Net Banking,2023-06-29
+446,102,TechWorld Delhi,Delhi,3,Headphones,Accessories,2000,4,8000,78,Returning,Credit Card,2023-02-14
+447,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,1,2000,75,Returning,UPI,2023-08-08
+448,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,2,4000,35,New,Credit Card,2023-10-11
+449,105,TechWorld Pune,Pune,10,Router,Networking,2500,5,12500,36,New,UPI,2023-04-16
+450,105,TechWorld Pune,Pune,10,Router,Networking,2500,5,12500,24,Returning,UPI,2023-11-27
+451,101,TechWorld Mumbai,Mumbai,4,Smartwatch,Wearables,7000,4,28000,49,New,Credit Card,2023-09-13
+452,105,TechWorld Pune,Pune,2,Laptop,Computers,55000,5,275000,1,Returning,UPI,2023-03-09
+453,104,TechWorld Hyderabad,Hyderabad,10,Router,Networking,2500,4,10000,46,New,Net Banking,2023-02-07
+454,101,TechWorld Mumbai,Mumbai,10,Router,Networking,2500,1,2500,1,Returning,Credit Card,2023-01-21
+455,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,5,17500,36,Returning,Net Banking,2023-12-26
+456,104,TechWorld Hyderabad,Hyderabad,2,Laptop,Computers,55000,5,275000,68,New,UPI,2023-02-12
+457,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,5,275000,26,New,UPI,2023-07-20
+458,105,TechWorld Pune,Pune,2,Laptop,Computers,55000,3,165000,89,Returning,Credit Card,2023-01-30
+459,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,4,220000,14,Returning,Cash,2023-06-08
+460,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,1,55000,90,New,Cash,2023-03-25
+461,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,5,110000,66,Returning,Credit Card,2023-07-10
+462,102,TechWorld Delhi,Delhi,5,Television,Home Electronics,30000,1,30000,98,New,UPI,2023-08-08
+463,103,TechWorld Bangalore,Bangalore,9,Camera,Photography,40000,1,40000,33,New,Net Banking,2023-08-22
+464,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,1,22000,63,New,UPI,2023-03-22
+465,103,TechWorld Bangalore,Bangalore,2,Laptop,Computers,55000,5,275000,86,New,Credit Card,2023-09-18
+466,101,TechWorld Mumbai,Mumbai,1,Smartphone,Mobile,15000,1,15000,31,New,Net Banking,2023-07-06
+467,104,TechWorld Hyderabad,Hyderabad,3,Headphones,Accessories,2000,2,4000,4,Returning,Credit Card,2023-06-14
+468,102,TechWorld Delhi,Delhi,7,Bluetooth Speaker,Accessories,3500,3,10500,34,New,UPI,2023-03-03
+469,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,2,30000,28,New,Net Banking,2023-02-05
+470,104,TechWorld Hyderabad,Hyderabad,5,Television,Home Electronics,30000,3,90000,41,New,Net Banking,2023-01-05
+471,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,3,21000,72,Returning,Credit Card,2023-08-26
+472,103,TechWorld Bangalore,Bangalore,10,Router,Networking,2500,4,10000,98,New,Credit Card,2023-03-19
+473,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,1,3500,29,Returning,Cash,2023-06-21
+474,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,3,10500,13,New,Credit Card,2023-08-03
+475,104,TechWorld Hyderabad,Hyderabad,1,Smartphone,Mobile,15000,2,30000,91,Returning,Cash,2023-01-23
+476,102,TechWorld Delhi,Delhi,9,Camera,Photography,40000,4,160000,89,Returning,Net Banking,2023-02-13
+477,105,TechWorld Pune,Pune,2,Laptop,Computers,55000,5,275000,17,Returning,Cash,2023-10-31
+478,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,4,60000,84,New,Credit Card,2023-05-30
+479,103,TechWorld Bangalore,Bangalore,6,Tablet,Mobile,22000,4,88000,89,Returning,UPI,2023-08-20
+480,103,TechWorld Bangalore,Bangalore,4,Smartwatch,Wearables,7000,1,7000,25,New,Cash,2023-03-21
+481,101,TechWorld Mumbai,Mumbai,3,Headphones,Accessories,2000,4,8000,59,Returning,Net Banking,2023-03-03
+482,105,TechWorld Pune,Pune,6,Tablet,Mobile,22000,2,44000,57,Returning,Net Banking,2023-05-16
+483,101,TechWorld Mumbai,Mumbai,2,Laptop,Computers,55000,2,110000,87,Returning,Cash,2023-04-21
+484,103,TechWorld Bangalore,Bangalore,3,Headphones,Accessories,2000,1,2000,91,New,UPI,2023-07-22
+485,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,3,45000,33,New,Cash,2023-07-27
+486,104,TechWorld Hyderabad,Hyderabad,9,Camera,Photography,40000,5,200000,31,New,Net Banking,2023-02-22
+487,102,TechWorld Delhi,Delhi,2,Laptop,Computers,55000,1,55000,7,New,Credit Card,2023-04-12
+488,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,1,22000,74,Returning,Cash,2023-01-12
+489,101,TechWorld Mumbai,Mumbai,4,Smartwatch,Wearables,7000,4,28000,16,New,UPI,2023-03-04
+490,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,1,8000,21,Returning,Net Banking,2023-09-12
+491,101,TechWorld Mumbai,Mumbai,7,Bluetooth Speaker,Accessories,3500,4,14000,22,Returning,Credit Card,2023-04-06
+492,103,TechWorld Bangalore,Bangalore,5,Television,Home Electronics,30000,4,120000,19,New,Credit Card,2023-11-28
+493,103,TechWorld Bangalore,Bangalore,8,Printer,Computers,8000,4,32000,70,Returning,Cash,2023-02-14
+494,103,TechWorld Bangalore,Bangalore,7,Bluetooth Speaker,Accessories,3500,2,7000,53,New,Credit Card,2023-11-19
+495,105,TechWorld Pune,Pune,1,Smartphone,Mobile,15000,4,60000,100,Returning,Net Banking,2023-10-06
+496,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,5,110000,64,Returning,Net Banking,2023-05-19
+497,102,TechWorld Delhi,Delhi,1,Smartphone,Mobile,15000,3,45000,76,New,Cash,2023-05-24
+498,101,TechWorld Mumbai,Mumbai,8,Printer,Computers,8000,5,40000,45,New,Credit Card,2023-02-21
+499,102,TechWorld Delhi,Delhi,4,Smartwatch,Wearables,7000,3,21000,68,New,Credit Card,2023-10-22
+500,104,TechWorld Hyderabad,Hyderabad,6,Tablet,Mobile,22000,2,44000,22,New,UPI,2023-12-24

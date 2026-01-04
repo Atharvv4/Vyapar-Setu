@@ -1,0 +1,50 @@
+doctype html
+html
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title Vyapar Setu
+    link(rel="stylesheet", href="/styles/dashboard.css")
+ 
+  body
+    .app
+      aside.sidebar
+        .logo vs
+        nav
+          a(href="/dashboard") Dashboard
+          a(href="/product") stock
+          
+
+          // show Billing only to store-manager and admin (safe check)
+          if user && (user.role === 'store-manager' )
+            a(href="/api/v1/pos") Billing 
+
+          if user && (user.role === 'store-manager' )
+            a(href="/order/low-stock") Low Stock Orders
+
+          if user && (user.role === 'admin' || user.role === 'admin')
+            a(href="/api/v1/store/admin-overview") Stores
+            
+
+          if user && user.role === 'admin'
+            a(href="/order/low-stock/admin/requests") oders
+
+      .main
+        .header
+          .header-left
+            .hamburger ☰
+            h1 Vyapar Setu
+            span.text-muted.header-info
+          .header-right
+            // show user info if present
+            if user
+              span.meta Hello #{user.firstName || user.name || 'User'}
+              span.meta.text-muted &nbsp;|&nbsp; Role: #{user.role}
+              a.btn.ghost(href="/auth/logout") Logout
+            else
+              a.btn(href="/auth/login") Login
+
+        .container
+          block content
+
+    script(src="/js/dashboard.js")

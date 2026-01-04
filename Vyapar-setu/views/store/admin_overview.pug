@@ -1,0 +1,62 @@
+//- views/store/admin_overview.pug
+extends ../layout
+
+block content
+  .store-page
+    h1 Admin Store Overview
+
+    if error
+      p(style="color:red") #{error}
+
+    if franchises && franchises.length
+      each franchise in franchises
+        - const name = franchise.franchise_name || (franchise._id ? String(franchise._id) : 'Unknown');
+        - const totalProducts = Number(franchise.total_products || 0);
+        - const lowStockCount = Number(franchise.low_stock_count || 0);
+        - const totalSalesNum = Number(franchise.totalSales || 0);
+
+        .franchise-card
+          h2 #{name} (Code: #{franchise._id})
+          // show totals with safe formatting
+          p
+            | Total Products: #{totalProducts.toLocaleString()}
+            | &nbsp;|&nbsp;
+           
+          if franchise.products && franchise.products.length
+            table.table
+              thead
+                tr
+                  th SKU
+                  th Name
+                  th Category
+                  th Unit Price
+                  th Stock Left
+              tbody
+                each product in franchise.products
+                  - const pUnit = Number(product.unit_price || 0);
+                  - const pStock = (typeof product.stock_left === 'number') ? product.stock_left : (product.stock_left || 0);
+                  tr
+                    td #{product.sku || '-'}
+                    td #{product.name || '-'}
+                    td #{product.category || '—'}
+                    td ₹#{pUnit.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}
+                    td
+                      if pStock <= 5
+                        span(style="color:red; font-weight:bold") #{pStock} (Low)
+                      else
+                        | #{pStock}
+          else
+            p No products listed for this franchise.
+
+    else
+      p No franchises found.
+
+  // optional debug: link to JSON view
+  if user && user.role === 'admin'
+    p
+      a(href=`/api/v1/store/admin-overview?json=1`) View raw JSON
+
+  // small style (optional)
+  style.
+    .franchise-card { border:1px solid #eee; padding:12px; margin:12px 0; border-radius:6px; background:#fff; }
+    .franchise-card h2 { margin:0 0 6px 0; }

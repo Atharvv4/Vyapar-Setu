@@ -1,0 +1,58 @@
+extends ../layout
+
+block content
+  .admin-stock
+    h1 Admin — Franchise Stock Overview
+    p.small Total franchises: #{totalFranchises}
+
+    if !franchises || !franchises.length
+      p No franchise stock data available.
+
+    each fran, idx in franchises
+      - const fid = fran._id || ('fr-' + idx)
+      .franchise-card
+        .card-header
+          h3 #{fran.franchise_name || 'Franchise: ' + (fran._id || '—')}
+          p.small Code: #{fran._id} • Products: #{fran.total_products} • Low stock: #{fran.low_stock_count}
+          // Toggle button
+          a.toggle(href="#"+fid, data-target="#"+fid) View products
+
+        // Collapsible product table (simple CSS/JS can toggle display)
+        .franchise-products(id=fid, style="margin-top:8px;")
+          table.table
+            thead
+              tr
+                th SKU
+                th Name
+                th Category
+                th Unit Price
+                th Stock Left
+                th Low
+            tbody
+              each p in fran.products
+                tr(class=p.low_stock ? 'low-row' : '')
+                  td #{p.sku}
+                  td #{p.name}
+                  td #{p.category || '—'}
+                  td #{p.unit_price ? '₹' + Number(p.unit_price).toFixed(2) : '—'}
+                  td #{(typeof p.stock_left !== 'undefined' ? p.stock_left : 0)}
+                  td #{p.low_stock ? 'Yes' : 'No'}
+
+    // simple client-side script for toggling (no dependency)
+    script.
+      document.addEventListener('click', function(e){
+        if(e.target && e.target.matches('a.toggle')){
+          e.preventDefault();
+          const target = e.target.getAttribute('data-target') || e.target.getAttribute('href');
+          if(!target) return;
+          const el = document.querySelector(target);
+          if(!el) return;
+          el.style.display = (el.style.display === 'none' || getComputedStyle(el).display === 'none') ? 'block' : 'none';
+        }
+      });
+
+    style.
+      .franchise-card { border: 1px solid #e5e7eb; padding: 12px; margin-bottom: 12px; border-radius: 6px; background: #fff; }
+      .card-header { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+      .low-row { background:#fff1f0; } /* light red for low stock rows */
+      .toggle { text-decoration:none; color:#2563eb; background:none; border:0; cursor:pointer; }

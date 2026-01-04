@@ -1,0 +1,36 @@
+extends ../layout
+
+block content
+  .invoice
+    h2 Invoice #{invoice.invoice_number}
+    p Date: #{new Date(invoice.createdAt).toLocaleString()}
+    if invoice.franchise_name
+      p Franchise: #{invoice.franchise_name} (#{invoice.franchise_code})
+    if invoice.customer_name
+      p Customer: #{invoice.customer_name}
+
+    table
+      thead
+        tr
+          th SKU
+          th Name
+          th Unit Price
+          th Qty
+          th Line
+      tbody
+        each item in invoice.items
+          tr
+            td #{item.sku}
+            td #{item.name}
+            td ₹#{Number(item.unit_price).toFixed(2)}
+            td #{item.quantity}
+            td ₹#{Number(item.line_total).toFixed(2)}
+
+    p Subtotal: ₹#{Number(invoice.subtotal).toFixed(2)}
+    p Tax (#{invoice.tax_rate}%): ₹#{Number(invoice.tax_amount).toFixed(2)}
+    p Discount: ₹#{Number(invoice.discount).toFixed(2)}
+    p Total: ₹strong ₹#{Number(invoice.total_amount).toFixed(2)}
+    p Payment: #{invoice.payment_method}
+    p Created by: #{user ? (user.firstName + ' ' + (user.lastName||'')) : '—'}
+
+    button(onclick="window.print()") Print

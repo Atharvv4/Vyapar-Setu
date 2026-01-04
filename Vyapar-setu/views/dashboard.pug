@@ -1,0 +1,91 @@
+extends layout
+
+block content
+  .dashboard
+    main.content
+      header
+        h1 Hello #{user ? (user.firstName + ' ' + (user.lastName||'')) : 'User'}
+        span.role Role: #{user ? user.role : 'guest'}
+
+      // KPI cards
+      .cards
+        .card
+          .title Total Sales
+          .value ₹#{kpis && kpis.totalSales ? Number(kpis.totalSales).toLocaleString() : 0}
+        .card
+          .title Total Orders
+          .value #{kpis && kpis.totalOrders ? kpis.totalOrders : 0}
+        .card
+          .title Active Stores
+          .value #{kpis && kpis.activeStores ? kpis.activeStores : 0}
+
+      // Recent Orders table
+      .panel
+        h3 Recent Orders
+        table.table
+          thead
+            tr
+              th Transaction / Invoice
+              th Franchise
+              th Product / Items
+              th Quantity
+              th Total Amount
+              th Date
+              th
+          tbody#recent-orders-body
+            if recentOrders && recentOrders.length
+              each order in recentOrders
+                - // support both DB invoices and CSV rows
+                - const isDb = !!order._id;
+                tr
+                  td
+                    if isDb
+                      a(href=`/api/v1/pos/invoice/${order._id}` target="_blank") #{order.invoice_number || order._id}
+                    else
+                      | #{order.transaction_id || order.invoice_number || '—'}
+                  td #{order.franchise_name || order.franchise || '—'}
+                  td
+                    if isDb
+                      each item in order.items
+                        div #{item.name} × #{item.quantity}
+                    else
+                      | #{order.product_name || '—'}
+                  td
+                    if isDb
+                      | #{(order.items || []).reduce((s,i)=>s + (Number(i.quantity)||0),0)}
+                    else
+                      | #{order.quantity || '—'}
+                  td ₹#{Number(order.total_amount || order.total || 0).toFixed(2)}
+                  td #{new Date(order.createdAt || order.date || Date.now()).toLocaleString()}
+                  td
+                    if isDb
+                      a(href=`/api/v1/pos/invoice/${order._id}` target="_blank") Print
+                    else
+                      | -
+
+            else
+              tr
+                td(colspan="7") No recent orders available
+
+      if infoMessage
+        .info #{infoMessage}
+
+      if user && user.role === 'admin'
+        .panel
+          h3 Admin Controls
+          a.btn(href="/api/v1/user") Manage Users
+          a.btn(href="/api/v1/product") Manage Products
+      else if user && user.role === 'store-manager'
+        .panel
+          h3 Store Manager
+          a.btn(href="/billing") Open POS / Billing
+          a.btn(href="/api/v1/stock") Adjust Stock
+          a.btn(href="/api/v1/product") Add Products
+      else
+        .panel
+          h3 Quick Actions
+          a.btn(href="/api/v1/product") Browse Products
+          a.btn(href="/api/v1/stock") My Stock
+
+  // include dashboard client script
+  script(src="/js/dashboard.js")
